@@ -379,13 +379,13 @@
 
                 if (!_editorInstalled) {
                     await jsModule.InvokeVoidAsync("HtmlEditorLoadCss");
-                    await jsModule.InvokeVoidAsync("LoadScript", "../_content/FreeBlazor/quill/quill.js", "Quill");
-                    //await jsRuntime.InvokeVoidAsync("import", "../_content/FreeBlazor/quill/quill.js");
+                    await jsModule.InvokeVoidAsync("LoadScript", "./_content/FreeBlazor/quill/quill.js", "Quill");
+                    //await jsRuntime.InvokeVoidAsync("import", "./_content/FreeBlazor/quill/quill.js");
                 }
 
                 if (!_beautifyInstalled) {
-                    await jsModule.InvokeVoidAsync("LoadScript", "../_content/FreeBlazor/beautify-html/beautify-html.min.js", "BeautifyHtml");
-                    //await jsRuntime.InvokeVoidAsync("import", "../_content/FreeBlazor/beautify-html/beautify-html.min.js");
+                    await jsModule.InvokeVoidAsync("LoadScript", "./_content/FreeBlazor/beautify-html/beautify-html.min.js", "BeautifyHtml");
+                    //await jsRuntime.InvokeVoidAsync("import", "./_content/FreeBlazor/beautify-html/beautify-html.min.js");
                 }
 
                 // It can take a few seconds for the ckeditor.js script to load, so try a few checks.
