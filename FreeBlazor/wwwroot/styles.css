@@ -194,6 +194,10 @@ table.table.paged-recordset-table tbody tr td {
     padding:.3rem .2rem .15rem .2rem;
 }
 
+table.table.paged-recordset-table tbody tr.extra-data td {
+    padding:.1rem .2rem .1rem .2rem;
+}
+
 table.table.paged-recordset-table thead tr th button,
 table.table.paged-recordset-table tbody tr td button {
     font-size:0.9em;

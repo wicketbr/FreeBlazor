@@ -30,6 +30,7 @@ namespace Demos
             app.UseHttpsRedirection();
 
             app.UseStaticFiles();
+
             app.UseAntiforgery();
 
             app.MapRazorPages();

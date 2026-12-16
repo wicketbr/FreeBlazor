@@ -367,7 +367,7 @@
                         foreach(var extraRowItem in extraData) {
                             counter++;
 
-                            rowClass = counter == extraData.Count() ? "sep-row" : "";
+                            rowClass = counter == extraData.Count() ? "extra-data sep-row" : "extra-data";
                             string rowDataValue = String.Empty;
 
                             if (!String.IsNullOrWhiteSpace(extraRowItem.Label)) {

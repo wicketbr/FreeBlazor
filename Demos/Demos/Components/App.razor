@@ -27,9 +27,15 @@
     <script src="_content/BlazorMonaco/lib/monaco-editor/min/vs/editor/editor.main.js"></script>
     *@
 
-    <script src="_framework/blazor.web.js"></script>
+    <script src="_framework/blazor.web.js" autostart="false"></script>
 
     <script type="text/javascript">
+        Blazor.start({
+            webAssembly: {
+                configureRuntime: dotnet => dotnet.withConfig({ maxParallelDownloads: 8, enableDownloadRetry: true })
+            }
+        });
+
         function CopyToClipboard(value) {
             navigator.clipboard.writeText(value);
         }
